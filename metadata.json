@@ -1,0 +1,5 @@
+{
+  "name": "Memory Hierarchy Explorer",
+  "description": "An interactive educational tool to learn about the computer memory hierarchy, including registers, cache, RAM, ROM, disk, and tape.",
+  "requestFramePermissions": []
+}
